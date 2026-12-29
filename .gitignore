@@ -6,7 +6,7 @@ build_asan/
 
 # Gradle
 .gradle/
-android/local.properties
+local.properties
 .cxx/
 
 # CMake / native

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Tela Server</string>
+    <string name="port_hint">UDP port</string>
+    <string name="fps_hint">FPS</string>
+    <string name="bitrate_hint">Bitrate kbps</string>
+    <string name="audio_relay">Audio relay (system audio)</string>
+    <string name="root_mode">Root input (evdev, requires root)</string>
+    <string name="accessibility_label">Tela Server input</string>
+    <string name="accessibility_summary">Inject remote mouse and keyboard input without root</string>
+    <string name="accessibility_description">Allows Tela Server to inject touch gestures and keyboard input received from the PC viewer. Used only when the server is running in non-root mode; no screen content is collected by this service.</string>
+    <string name="enable_accessibility">ENABLE ACCESSIBILITY</string>
+    <string name="accessibility_settings">ACCESSIBILITY SETTINGS</string>
+    <string name="start_server">START SERVER</string>
+    <string name="stop_server">STOP SERVER</string>
+    <string name="log_header">LOG</string>
+</resources>
